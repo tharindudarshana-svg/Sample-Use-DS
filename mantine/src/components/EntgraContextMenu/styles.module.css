@@ -1,0 +1,49 @@
+.wrapper {
+  position: relative;
+}
+
+.virtualTarget {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.dropdown {
+  width: 214px;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 12px;
+  box-shadow: var(--entgra-shadow-3);
+  padding: 6px;
+  animation: entgra-pop-in 0.12s ease;
+}
+
+.item {
+  border-radius: 8px;
+  padding: 8px 11px;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+}
+
+.itemLabel {
+  color: var(--entgra-ash-700);
+}
+
+.shortcut {
+  font-size: 11px;
+  color: var(--entgra-ash-300);
+  font-family: var(--entgra-font-mono);
+}
+
+.divider {
+  margin: 5px 8px;
+  border-top-color: var(--entgra-ash-50);
+}
+
+.destructiveItem .itemLabel,
+.destructiveItem {
+  color: var(--entgra-danger);
+}
+.destructiveItem .shortcut {
+  color: color-mix(in srgb, var(--entgra-danger) 40%, #fff);
+}

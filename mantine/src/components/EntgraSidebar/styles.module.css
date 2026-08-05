@@ -1,0 +1,274 @@
+.root {
+  position: relative;
+}
+
+/* ===== rail ===== */
+.rail {
+  width: 252px;
+  height: 100vh;
+  flex: none;
+  box-sizing: border-box;
+  background: #fff;
+  padding: 14px;
+  box-shadow: var(--entgra-shadow-1);
+  display: flex;
+  flex-direction: column;
+  transition: width 0.18s ease;
+}
+.railCollapsed {
+  width: 76px;
+}
+
+/* mobile: rail becomes a fixed slide-in drawer */
+.railDrawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(78vw, 280px);
+  border-radius: 0;
+  border-right: 1px solid var(--entgra-ash-200);
+  border-top: 0;
+  border-bottom: 0;
+  border-left: 0;
+  box-shadow: var(--entgra-shadow-4);
+  z-index: 50;
+  transform: translateX(-100%);
+  transition: transform 0.22s ease;
+  overflow-y: auto;
+}
+.railDrawerOpen {
+  transform: translateX(0);
+}
+
+/* ===== brand ===== */
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 6px 8px 18px;
+}
+.brandRowCollapsed {
+  justify-content: center;
+  padding-left: 0;
+  padding-right: 0;
+}
+.brandMark {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 9px;
+  background: var(--entgra-accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brandLabel {
+  min-width: 0;
+  overflow: hidden;
+}
+.brandName {
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.brandTagline {
+  font-size: 11px;
+  color: var(--entgra-ash-400);
+  white-space: nowrap;
+}
+
+/* ===== nav list ===== */
+.navList {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-height: 0;
+}
+
+.navItem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 13px;
+  border-radius: 11px;
+  color: var(--entgra-ash-600);
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+.navItem:hover {
+  background: var(--entgra-ash-50);
+}
+.railCollapsed .navItem {
+  justify-content: center;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.navItemChild {
+  padding: 9px 13px 9px 13px;
+  font-size: 13.5px;
+}
+
+.navItemActive {
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+  font-weight: 600;
+}
+.navItemActive:hover {
+  background: var(--entgra-accent-soft);
+}
+
+.activeBar {
+  position: absolute;
+  left: 0;
+  top: 9px;
+  bottom: 9px;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--entgra-accent);
+}
+
+.navIcon {
+  flex: none;
+}
+
+.navLabel {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+.navLabelHidden {
+  display: none;
+}
+
+.navBadge {
+  flex: none;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--entgra-danger);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.navDot {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--entgra-danger);
+  border: 1.5px solid #fff;
+}
+
+.chevron {
+  flex: none;
+  color: var(--entgra-ash-400);
+  transition: transform 0.15s ease;
+}
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+/* ===== group body ===== */
+.groupBody {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.18s ease;
+}
+.groupBodyOpen {
+  grid-template-rows: 1fr;
+}
+.groupBodyInner {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-left: 21px;
+}
+.groupBodyInner > .navItem {
+  padding-top: 3px;
+}
+
+/* ===== collapse toggle ===== */
+.collapseRow {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--entgra-ash-100);
+  flex: none;
+}
+.collapseIcon {
+  transition: transform 0.18s ease;
+}
+.collapseIconRotated {
+  transform: rotate(180deg);
+}
+
+/* ===== mobile top bar ===== */
+.mobileBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  box-shadow: var(--entgra-shadow-1);
+}
+.hamburgerBtn {
+  cursor: pointer;
+  border: 1px solid var(--entgra-ash-200);
+  background: #fff;
+  color: var(--entgra-ash-900);
+  border-radius: var(--entgra-radius);
+  padding: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.hamburgerBtn:hover {
+  background: var(--entgra-ash-50);
+}
+.mobileBrandMark {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: var(--entgra-accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== backdrop ===== */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 24, 40, 0.42);
+  z-index: 40;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.backdropVisible {
+  opacity: 1;
+  pointer-events: auto;
+}

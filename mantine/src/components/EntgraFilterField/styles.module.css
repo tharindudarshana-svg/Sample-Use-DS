@@ -1,0 +1,177 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--entgra-shadow-1);
+  position: relative;
+}
+.title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.desc {
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+  margin-bottom: 14px;
+}
+
+.inputWrap {
+  position: relative;
+}
+.icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--entgra-ash-400);
+}
+.chevron {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--entgra-ash-400);
+}
+.input {
+  width: 100%;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  color: var(--entgra-ash-900);
+  padding: 9px 12px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  outline: none;
+  box-sizing: border-box;
+}
+.input:focus {
+  border-color: var(--entgra-accent);
+}
+.inputWithLeftIcon {
+  padding-left: 34px;
+}
+.select {
+  appearance: none;
+  cursor: pointer;
+  padding-right: 34px;
+}
+
+.multiTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--entgra-ash-900);
+}
+.multiCaretOpen {
+  transform: rotate(180deg);
+}
+.multiPanel {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  top: calc(100% - 6px);
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 12px;
+  box-shadow: var(--entgra-shadow-3);
+  padding: 6px;
+  z-index: 10;
+  animation: entgra-pop-in 0.14s ease;
+}
+.multiRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.multiRow:hover {
+  background: var(--entgra-ash-50);
+}
+.box {
+  width: 17px;
+  height: 17px;
+  border-radius: 5px;
+  border: 1.5px solid var(--entgra-ash-300);
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.boxChecked {
+  background: var(--entgra-accent);
+  border-color: var(--entgra-accent);
+}
+
+.presetRow {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.presetBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 500;
+  font-size: 12px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--entgra-ash-200);
+  background: #fff;
+  color: var(--entgra-ash-600);
+}
+.presetBtnActive {
+  background: var(--entgra-accent);
+  border-color: var(--entgra-accent);
+  color: #fff;
+}
+.rangeRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rangeInput {
+  flex: 1;
+  min-width: 0;
+}
+.rangeSep {
+  color: var(--entgra-ash-400);
+  font-size: 12px;
+  flex: none;
+}
+
+.segmentGroup {
+  display: inline-flex;
+  background: var(--entgra-ash-50);
+  border-radius: calc(var(--entgra-radius) - 2px);
+  padding: 3px;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+.segmentBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 12.5px;
+  padding: 7px 13px;
+  border-radius: calc(var(--entgra-radius) - 4px);
+  border: 0;
+  background: transparent;
+  color: var(--entgra-ash-500);
+}
+.segmentBtnActive {
+  background: #fff;
+  color: var(--entgra-ash-900);
+  box-shadow: var(--entgra-shadow-1);
+}

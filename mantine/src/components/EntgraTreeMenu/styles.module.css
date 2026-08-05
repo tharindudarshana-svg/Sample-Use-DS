@@ -1,0 +1,73 @@
+.tree {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  padding: 14px;
+  box-shadow: var(--entgra-shadow-1);
+  max-width: 420px;
+}
+
+.branch {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  padding-right: 11px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--entgra-ash-700);
+}
+.branch:hover {
+  background: var(--entgra-ash-50);
+}
+
+.chevron {
+  flex: none;
+  color: var(--entgra-ash-400);
+  transition: transform 0.14s ease;
+}
+.chevronOpen {
+  transform: rotate(90deg);
+}
+
+.folderIcon {
+  flex: none;
+  color: currentColor;
+}
+
+.children {
+  display: flex;
+  flex-direction: column;
+}
+
+.leaf {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-right: 11px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--entgra-ash-600);
+}
+.leaf:hover {
+  background: var(--entgra-ash-50);
+}
+.leafSelected {
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent-700);
+  font-weight: 600;
+}
+
+.leafDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--entgra-ash-300);
+  flex: none;
+}

@@ -1,0 +1,64 @@
+.checkboxRoot :global(.mantine-Checkbox-input) {
+  cursor: pointer;
+}
+.checkboxInput {
+  border-radius: 5px;
+  border-color: var(--entgra-ash-300);
+}
+.checkboxInput:checked {
+  background: var(--entgra-accent);
+  border-color: var(--entgra-accent);
+}
+.checkboxLabel {
+  font-size: 14px;
+  color: var(--entgra-ash-700);
+  padding-left: 11px;
+  cursor: pointer;
+}
+
+.radioInput {
+  border-color: var(--entgra-ash-300);
+}
+.radioInput:checked {
+  background: #fff;
+  border-color: var(--entgra-accent);
+}
+.radioIcon {
+  color: var(--entgra-accent);
+}
+.radioLabel {
+  font-size: 14px;
+  color: var(--entgra-ash-700);
+  padding-left: 11px;
+  cursor: pointer;
+}
+.radioGroupRow {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.radioGroupColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.switchTrack {
+  background: var(--entgra-ash-200);
+  border: 0;
+  cursor: pointer;
+}
+.switchTrack[data-checked] {
+  background: var(--entgra-accent);
+}
+.switchLabel {
+  font-size: 14px;
+  color: var(--entgra-ash-700);
+  cursor: pointer;
+}
+.switchBody {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

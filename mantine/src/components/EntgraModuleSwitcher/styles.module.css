@@ -1,0 +1,104 @@
+.popoverDropdown {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 8px);
+  padding: 22px;
+  box-shadow: var(--entgra-shadow-3);
+  max-width: 520px;
+  width: max-content;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.manageLink {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--entgra-accent);
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+.manageLink:hover {
+  opacity: 0.78;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 18px 10px;
+  border-radius: 14px;
+  border: 1px solid var(--entgra-ash-100);
+  background: #fff;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  text-align: center;
+}
+.tile:hover {
+  background: var(--entgra-ash-50);
+}
+
+.tileActive {
+  --module-accent: var(--entgra-module-accent, var(--entgra-accent));
+  border-color: color-mix(in srgb, var(--module-accent) 30%, #fff);
+  background: color-mix(in srgb, var(--module-accent) 8%, #fff);
+}
+.tileActive:hover {
+  background: color-mix(in srgb, var(--module-accent) 12%, #fff);
+}
+
+.tileIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.tileIconActive {
+  background: var(--module-accent, var(--entgra-accent));
+  color: #fff;
+}
+
+.tileLabel {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--entgra-ash-600);
+}
+
+.tileLabelActive {
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}

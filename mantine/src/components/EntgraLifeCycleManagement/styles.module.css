@@ -1,0 +1,87 @@
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.card {
+  text-align: left;
+  cursor: pointer;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--entgra-ash-100);
+  background: #fff;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+.card:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--entgra-accent-soft);
+}
+.cardSelected {
+  border-color: var(--entgra-accent);
+  background: var(--entgra-accent-soft);
+}
+
+.cardLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.cardDesc {
+  font-size: 12.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 2px;
+}
+
+.historyLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  margin-bottom: 10px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.timelineRow {
+  display: flex;
+  gap: 12px;
+  padding-bottom: 14px;
+}
+
+.timelineRail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: none;
+}
+.timelineDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--entgra-ash-300);
+  margin-top: 4px;
+  flex: none;
+}
+.timelineLine {
+  width: 1px;
+  flex: 1;
+  background: var(--entgra-ash-100);
+  margin-top: 4px;
+}
+
+.timelineTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-700);
+}
+.timelineMeta {
+  font-size: 11.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 2px;
+}

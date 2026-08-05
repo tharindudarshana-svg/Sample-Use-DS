@@ -1,0 +1,150 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.column {
+  background: var(--entgra-ash-50);
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.columnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+.columnTitle {
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.columnCount {
+  color: var(--entgra-ash-400);
+  font-weight: 500;
+}
+
+.columnDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 12px;
+  padding: 13px;
+  margin-bottom: 10px;
+  box-shadow: var(--entgra-shadow-1);
+  cursor: pointer;
+}
+.card:last-child {
+  margin-bottom: 0;
+}
+.card:hover {
+  box-shadow: var(--entgra-shadow-2);
+}
+
+.cardDone {
+  opacity: 0.75;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.cardTitle {
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.cardTitleDone {
+  text-decoration: line-through;
+  color: var(--entgra-ash-400);
+}
+
+.doneIcon {
+  flex: none;
+  color: var(--entgra-success);
+}
+
+.cardMeta {
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+  margin-bottom: 10px;
+}
+
+.progress {
+  margin-bottom: 10px;
+}
+
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.assignee {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+  font-family: var(--entgra-font-base);
+  font-size: 10px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex: none;
+}
+.assigneeImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.moveBtn {
+  border: 0;
+  background: transparent;
+  color: var(--entgra-ash-400);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 6px;
+}
+.moveBtn:hover {
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-700);
+}
+
+.menuDropdown {
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 12px;
+  padding: 6px;
+}
+
+.menuItem {
+  border-radius: 8px;
+  padding: 8px 11px;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  color: var(--entgra-ash-700);
+}

@@ -1,0 +1,68 @@
+.overlay {
+  background: rgba(18, 22, 29, 0.5);
+  backdrop-filter: blur(2px);
+}
+
+.content {
+  box-shadow: var(--entgra-shadow-4);
+  overflow: hidden;
+}
+
+.bodyRoot {
+  padding: 0;
+}
+
+.header {
+  padding: 24px 26px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  font-family: var(--entgra-font-base);
+}
+
+.title {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--entgra-ash-900);
+}
+
+.subtitle {
+  font-size: 13.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 3px;
+}
+
+.close {
+  border: 0;
+  cursor: pointer;
+  background: var(--entgra-ash-50);
+  color: var(--entgra-ash-500);
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.close:hover {
+  background: var(--entgra-ash-100);
+}
+
+.body {
+  padding: 20px 26px;
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  color: var(--entgra-ash-700);
+}
+
+.footer {
+  padding: 16px 26px;
+  background: var(--entgra-ash-50);
+  border-top: 1px solid var(--entgra-ash-50);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

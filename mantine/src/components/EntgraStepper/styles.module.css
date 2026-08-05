@@ -1,0 +1,134 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 8px);
+  padding: 32px;
+  box-shadow: var(--entgra-shadow-1);
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.trackItem {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+.trackItem:last-child {
+  flex: none;
+}
+
+.dot {
+  cursor: default;
+  font-family: var(--entgra-font-mono);
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid var(--entgra-ash-200);
+  background: #fff;
+  color: var(--entgra-ash-400);
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dotDone {
+  cursor: pointer;
+  border-color: var(--entgra-accent);
+  background: var(--entgra-accent);
+  color: #fff;
+}
+
+.dotActive {
+  border-color: var(--entgra-accent);
+  color: var(--entgra-accent);
+  box-shadow: 0 0 0 4px var(--entgra-accent-soft);
+}
+
+.dot:disabled {
+  cursor: default;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  background: var(--entgra-ash-200);
+  margin: 0 4px;
+}
+.lineDone {
+  background: var(--entgra-accent);
+}
+
+.labelRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--entgra-ash-400);
+  margin: -16px 0 26px;
+  padding: 0 2px;
+}
+.stepLabelActive {
+  color: var(--entgra-ash-900);
+  font-weight: 600;
+}
+
+.contentBox {
+  background: var(--entgra-ash-50);
+  border-radius: 14px;
+  padding: 22px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+.contentTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--entgra-ash-900);
+}
+.contentBody {
+  font-size: 13.5px;
+  color: var(--entgra-ash-500);
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.backBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13.5px;
+  padding: 10px 18px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-ash-700);
+  border: 1px solid var(--entgra-ash-200);
+}
+.backBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.nextBtn {
+  border: 0;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13.5px;
+  padding: 10px 18px;
+  border-radius: var(--entgra-radius);
+  background: var(--entgra-accent);
+  color: #fff;
+}
+.nextBtn:hover {
+  background: color-mix(in srgb, var(--entgra-accent) 82%, #000);
+}

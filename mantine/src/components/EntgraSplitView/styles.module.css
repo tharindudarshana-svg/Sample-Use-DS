@@ -1,0 +1,44 @@
+.shell {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  display: flex;
+  overflow: hidden;
+}
+
+.pane {
+  min-width: 0;
+  overflow: auto;
+  padding: 22px;
+}
+
+.divider {
+  width: 9px;
+  flex: none;
+  background: var(--entgra-ash-50);
+  border-left: 1px solid var(--entgra-ash-100);
+  border-right: 1px solid var(--entgra-ash-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: col-resize;
+  touch-action: none;
+}
+.divider:focus-visible {
+  outline: 2px solid var(--entgra-accent);
+  outline-offset: -2px;
+}
+.dividerActive {
+  background: var(--entgra-accent-soft);
+}
+
+.grip {
+  width: 3px;
+  height: 34px;
+  border-radius: 3px;
+  background: var(--entgra-ash-300);
+}
+.dividerActive .grip {
+  background: var(--entgra-accent);
+}

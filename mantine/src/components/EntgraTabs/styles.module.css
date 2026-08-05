@@ -1,0 +1,68 @@
+.tabsRoot {
+  font-family: var(--entgra-font-base);
+}
+
+/* underline tabs */
+.list {
+  display: flex;
+  gap: 28px;
+  border-bottom: 1px solid var(--entgra-ash-100);
+}
+.tab {
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  font-family: var(--entgra-font-base);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0 0 13px;
+  color: var(--entgra-ash-400);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+.tab:hover:not([data-disabled]) {
+  color: var(--entgra-ash-700);
+}
+.tab[data-active] {
+  color: var(--entgra-accent);
+  font-weight: 600;
+  border-bottom-color: var(--entgra-accent);
+}
+.tab[data-disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.panel {
+  font-size: 14px;
+  color: var(--entgra-ash-600);
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* segmented control */
+.segmented {
+  font-family: var(--entgra-font-base);
+}
+.segRoot {
+  background: var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) - 2px);
+  padding: 3px;
+  border: 0;
+}
+.segIndicator {
+  background: #fff;
+  box-shadow: var(--entgra-shadow-1);
+  border-radius: calc(var(--entgra-radius) - 5px);
+}
+.segLabel {
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--entgra-ash-600);
+  padding: 7px 15px;
+}
+.segLabel[data-active] {
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}

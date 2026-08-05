@@ -1,0 +1,112 @@
+/* Numbered pagination */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pageSize {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pageSizeLabel {
+  font-size: 13px;
+  color: var(--entgra-ash-400);
+}
+.selectInput {
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  padding: 7px 30px 7px 11px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 9px;
+  background: #fff;
+  cursor: pointer;
+  min-height: 0;
+  height: auto;
+}
+
+.paginationRoot {
+  gap: 6px;
+}
+.control {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border-radius: 9px;
+  border: 1px solid var(--entgra-ash-200);
+  background: #fff;
+  color: var(--entgra-ash-700);
+  font-size: 13px;
+  font-weight: 500;
+}
+.control:hover {
+  background: var(--entgra-ash-50);
+}
+.control[data-active] {
+  border: 0;
+  background: var(--entgra-accent);
+  color: #fff;
+  font-weight: 600;
+}
+.control:disabled {
+  color: var(--entgra-ash-300);
+  cursor: not-allowed;
+}
+.dots {
+  color: var(--entgra-ash-400);
+}
+
+/* Simple prev/next */
+.simpleRow {
+  display: flex;
+  gap: 8px;
+}
+.simpleBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 15px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  color: var(--entgra-ash-700);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.simpleBtn:hover:not(:disabled) {
+  background: var(--entgra-ash-50);
+}
+.simpleBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Load more */
+.loadMoreBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 18px;
+  border-radius: var(--entgra-radius);
+  background: var(--entgra-ash-50);
+  border: 1px solid var(--entgra-ash-100);
+  color: var(--entgra-ash-700);
+}
+.loadMoreBtn:hover:not(:disabled) {
+  background: var(--entgra-ash-100);
+}
+.loadMoreBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.loadMoreBtn[data-loading] {
+  cursor: progress;
+}

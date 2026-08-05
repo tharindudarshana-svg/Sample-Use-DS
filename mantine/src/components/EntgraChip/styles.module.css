@@ -1,0 +1,52 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 8px 6px 13px;
+  border-radius: 999px;
+}
+.chip.noRemove {
+  padding: 6px 13px;
+}
+.accent {
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+}
+.neutral {
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+}
+.remove {
+  border: 0;
+  cursor: pointer;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  line-height: 1;
+  padding: 0;
+  flex: none;
+}
+.accent .remove {
+  background: var(--entgra-accent-300);
+  color: var(--entgra-accent);
+}
+.neutral .remove {
+  background: var(--entgra-ash-200);
+  color: var(--entgra-ash-500);
+}
+
+.tag {
+  display: inline-flex;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+}

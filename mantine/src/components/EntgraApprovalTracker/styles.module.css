@@ -1,0 +1,112 @@
+.tracker {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 8px);
+  padding: 28px 30px;
+  box-shadow: var(--entgra-shadow-1);
+  max-width: 560px;
+  font-family: var(--entgra-font-base);
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.railCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.marker {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.markerApproved {
+  background: var(--entgra-success);
+  color: #fff;
+}
+
+.markerCurrent {
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+  border: 2px solid var(--entgra-accent);
+}
+
+.markerPending {
+  background: #fff;
+  color: var(--entgra-ash-300);
+  border: 2px solid var(--entgra-ash-200);
+}
+
+.rail {
+  flex: 1;
+  width: 2px;
+  margin: 4px 0;
+}
+
+.railApproved {
+  background: var(--entgra-success-soft);
+}
+
+.railDefault {
+  background: var(--entgra-ash-100);
+}
+
+.body {
+  flex: 1;
+}
+
+.bodyPad {
+  padding-bottom: 22px;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.titleCurrent {
+  color: var(--entgra-accent);
+}
+
+.titlePending {
+  color: var(--entgra-ash-400);
+}
+
+.timestamp {
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+  white-space: nowrap;
+}
+
+.timestampCurrent {
+  font-weight: 600;
+  color: var(--entgra-accent);
+}
+
+.note {
+  font-size: 12.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 2px;
+}
+
+.notePending {
+  color: var(--entgra-ash-300);
+}

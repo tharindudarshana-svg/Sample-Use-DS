@@ -1,0 +1,75 @@
+/* Priority flag */
+.flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.md {
+  font-size: 12.5px;
+  padding: 5px 12px;
+}
+.sm {
+  font-size: 11.5px;
+  padding: 3px 9px;
+}
+
+.high {
+  background: var(--entgra-danger-soft);
+  color: var(--entgra-danger);
+}
+.medium {
+  background: var(--entgra-warning-soft);
+  color: var(--entgra-warning);
+}
+.low {
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+}
+.urgent {
+  background: var(--entgra-danger);
+  color: #fff;
+}
+
+/* Ribbon */
+.ribbonWrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: calc(var(--entgra-radius) + 2px);
+}
+
+.ribbon {
+  position: absolute;
+  top: 13px;
+  right: -34px;
+  transform: rotate(45deg);
+  color: #fff;
+  font-family: var(--entgra-font-base);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 4px 40px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.new,
+.success {
+  background: var(--entgra-success);
+}
+.overdue,
+.danger {
+  background: var(--entgra-danger);
+}
+.warning {
+  background: var(--entgra-warning);
+}
+.info {
+  background: var(--entgra-info);
+}
+.accent {
+  background: var(--entgra-accent);
+}

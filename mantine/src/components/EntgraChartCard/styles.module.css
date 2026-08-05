@@ -1,0 +1,87 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  padding: 22px;
+  font-family: var(--entgra-font-base);
+}
+
+.head {
+  margin-bottom: 20px;
+}
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  margin-bottom: 2px;
+}
+.subtitle {
+  font-size: 13px;
+  color: var(--entgra-ash-400);
+}
+
+/* bar chart */
+.barRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+}
+.barCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  height: 100%;
+  justify-content: flex-end;
+}
+.bar {
+  width: 100%;
+  max-width: 34px;
+  background: var(--entgra-ash-200);
+  border-radius: 7px 7px 0 0;
+  transition: height 0.2s ease;
+}
+.barHighlight {
+  background: var(--entgra-accent);
+}
+.barLabel {
+  font-size: 10px;
+  color: var(--entgra-ash-400);
+}
+.barLabelActive {
+  color: var(--entgra-ash-700);
+  font-weight: 600;
+}
+
+/* line chart */
+.legend {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--entgra-ash-600);
+}
+.legendSwatch {
+  width: 14px;
+  height: 3px;
+  border-radius: 2px;
+  flex: none;
+}
+.svg {
+  width: 100%;
+  display: block;
+}
+.gridline {
+  stroke: var(--entgra-ash-50);
+  stroke-width: 1;
+}

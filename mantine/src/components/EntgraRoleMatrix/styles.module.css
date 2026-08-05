@@ -1,0 +1,88 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+  font-family: var(--entgra-font-base);
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.theadRow {
+  background: var(--entgra-ash-50);
+}
+
+.th {
+  position: sticky;
+  top: 0;
+  background: var(--entgra-ash-50);
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-600);
+  padding: 12px 18px;
+  z-index: 1;
+}
+
+.thRole {
+  text-align: center;
+  padding: 12px 14px;
+}
+
+.tr {
+  border-top: 1px solid var(--entgra-ash-50);
+}
+
+.tdLabel {
+  padding: 13px 18px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--entgra-ash-900);
+  white-space: nowrap;
+}
+
+.tdCell {
+  padding: 13px 14px;
+  text-align: center;
+}
+
+.cell {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: transparent;
+  color: var(--entgra-ash-200);
+}
+
+.cell:hover:not(:disabled) {
+  background: var(--entgra-ash-50);
+}
+
+.cellGranted {
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+}
+
+.cellGranted:hover:not(:disabled) {
+  background: var(--entgra-accent-soft);
+}
+
+.cell:disabled {
+  cursor: default;
+}

@@ -1,0 +1,183 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+}
+.card.panel {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--entgra-ash-25);
+}
+
+.header {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 12px;
+}
+.headerText {
+  font-size: 14.5px;
+  color: var(--entgra-ash-500);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.matchToggle {
+  display: inline-flex;
+  background: var(--entgra-ash-50);
+  border-radius: 8px;
+  padding: 3px;
+  gap: 3px;
+  vertical-align: middle;
+  margin: 0 4px;
+}
+.matchBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 12.5px;
+  padding: 5px 11px;
+  border-radius: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--entgra-ash-500);
+}
+.matchBtnActive {
+  background: #12161d;
+  color: #fff;
+}
+
+.body {
+  padding: 18px 20px;
+}
+.condRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  row-gap: 8px;
+}
+.condList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.selectWrap {
+  position: relative;
+  width: 180px;
+  flex: none;
+}
+.selectWrap.op {
+  width: 150px;
+}
+.select {
+  width: 100%;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  color: var(--entgra-ash-900);
+  padding: 9px 32px 9px 12px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+}
+.chevron {
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--entgra-ash-400);
+}
+.valueInput {
+  flex: 1;
+  min-width: 140px;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  color: var(--entgra-ash-900);
+  padding: 9px 12px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  outline: none;
+}
+.removeBtn {
+  cursor: pointer;
+  font-family: inherit;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--entgra-radius);
+  border: 1px solid var(--entgra-ash-200);
+  background: #fff;
+  color: var(--entgra-ash-400);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.addCondBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 13px;
+  border-radius: var(--entgra-radius);
+  background: transparent;
+  color: var(--entgra-accent);
+  border: 1px dashed color-mix(in srgb, var(--entgra-accent) 40%, #fff);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+.footerActions {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  row-gap: 9px;
+}
+.secondaryBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 15px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-ash-700);
+  border: 1px solid var(--entgra-ash-200);
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.applyBtn {
+  border: 0;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 17px;
+  border-radius: var(--entgra-radius);
+  background: var(--entgra-accent);
+  color: #fff;
+  white-space: nowrap;
+}

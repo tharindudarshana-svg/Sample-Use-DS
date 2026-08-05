@@ -1,0 +1,59 @@
+.root {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 18px;
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+}
+
+.item:not(:last-child) {
+  border-bottom: 1px solid var(--entgra-ash-100);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  cursor: pointer;
+  user-select: none;
+}
+.header:hover {
+  background: var(--entgra-ash-25);
+}
+
+.question {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.chevron {
+  flex: none;
+  color: var(--entgra-ash-400);
+  transition: transform 0.18s ease;
+}
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.2s ease;
+}
+.bodyOpen {
+  grid-template-rows: 1fr;
+}
+
+.bodyInner {
+  overflow: hidden;
+}
+
+.content {
+  padding: 0 22px 20px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--entgra-ash-500);
+}

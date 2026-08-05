@@ -1,0 +1,86 @@
+.grid {
+  display: grid;
+}
+
+.widget {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 4px);
+  padding: 18px;
+  box-shadow: var(--entgra-shadow-1);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  gap: 8px;
+}
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--entgra-ash-400);
+  min-width: 0;
+}
+.grip {
+  cursor: grab;
+  flex: none;
+}
+.grip:active {
+  cursor: grabbing;
+}
+.title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-700);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.menuTrigger {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 2px;
+  color: var(--entgra-ash-300);
+  display: inline-flex;
+  align-items: center;
+  border-radius: 6px;
+  flex: none;
+}
+.menuTrigger:hover {
+  color: var(--entgra-ash-600);
+  background: var(--entgra-ash-50);
+}
+.menuDropdown {
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 12px;
+  box-shadow: var(--entgra-shadow-3);
+}
+.menuItem {
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+}
+
+.content {
+  min-height: 0;
+}
+
+.addWidgetBtn {
+  margin-top: 16px;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 10px 16px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-accent);
+  border: 1px dashed var(--entgra-accent-300);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}

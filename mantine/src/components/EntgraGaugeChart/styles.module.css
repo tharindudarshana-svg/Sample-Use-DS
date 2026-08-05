@@ -1,0 +1,88 @@
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.gaugeCard {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  padding: 24px;
+  text-align: center;
+}
+.arcWrap {
+  position: relative;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.arc {
+  border-radius: 50%;
+}
+.mask {
+  position: absolute;
+  border-radius: 50%;
+  background: #fff;
+}
+.readout {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 6px;
+}
+.value {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.caption {
+  font-size: 11px;
+  color: var(--entgra-ash-400);
+}
+
+.funnelCard {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  padding: 24px;
+}
+.stages {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+.stage {
+  position: relative;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--entgra-ash-50);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  font-size: 12.5px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+.stageFill {
+  position: absolute;
+  inset: 0;
+  background: var(--entgra-accent);
+}
+.stageLabel,
+.stageValue {
+  position: relative;
+  z-index: 1;
+}
+.stageLabel[data-tone='dark'],
+.stageValue[data-tone='dark'] {
+  color: var(--entgra-ash-900);
+}
+.stageLabel[data-tone='light'],
+.stageValue[data-tone='light'] {
+  color: #fff;
+}

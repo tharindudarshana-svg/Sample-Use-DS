@@ -1,0 +1,244 @@
+/* ===== Global header ===== */
+.globalHeader {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 18px;
+  background: #fff;
+  box-shadow: var(--entgra-shadow-1);
+  position: relative;
+  z-index: 3;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex: none;
+}
+.brandMark {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 9px;
+  background: var(--entgra-accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brandName {
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.headerCrumb {
+  flex: none;
+}
+
+.searchWrap {
+  position: relative;
+  flex: 1;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.searchIcon {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--entgra-ash-400);
+  pointer-events: none;
+}
+.searchInput {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  color: var(--entgra-ash-900);
+  padding: 9px 13px 9px 38px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 999px;
+  background: var(--entgra-ash-50);
+  outline: none;
+}
+.searchInput:focus {
+  border-color: var(--entgra-accent);
+  background: #fff;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+}
+
+.createBtn {
+  border: 0;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 15px 9px 16px;
+  border-radius: var(--entgra-radius);
+  background: var(--entgra-accent);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+.createBtn:hover {
+  background: color-mix(in srgb, var(--entgra-accent) 82%, #000);
+}
+
+.iconBtn {
+  cursor: pointer;
+  font-family: inherit;
+  padding: 9px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-ash-600);
+  border: 1px solid var(--entgra-ash-200);
+  display: inline-flex;
+  position: relative;
+}
+.iconBtn:hover {
+  background: var(--entgra-ash-50);
+}
+.notifDot {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--entgra-danger);
+  border: 1.5px solid #fff;
+}
+
+.divider {
+  width: 1px;
+  height: 26px;
+  background: var(--entgra-ash-100);
+  flex: none;
+}
+
+.accountTrigger {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  padding: 4px 8px 4px 4px;
+  border-radius: 999px;
+  border: 1px solid var(--entgra-ash-200);
+  background: #fff;
+  font-family: var(--entgra-font-base);
+}
+.accountTrigger:hover {
+  background: var(--entgra-ash-50);
+}
+.accountText {
+  line-height: 1.15;
+  text-align: left;
+}
+.accountName {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  white-space: nowrap;
+}
+.accountRole {
+  display: block;
+  font-size: 11px;
+  color: var(--entgra-ash-400);
+  white-space: nowrap;
+}
+.accountChevron {
+  color: var(--entgra-ash-400);
+  flex: none;
+}
+
+.menuDropdown {
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid var(--entgra-ash-100);
+  box-shadow: var(--entgra-shadow-3);
+}
+.menuHeader {
+  padding: 10px 12px 8px;
+}
+.menuHeaderName {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.menuHeaderEmail {
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+}
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  color: var(--entgra-ash-700);
+}
+.menuItem:hover {
+  background: var(--entgra-ash-50);
+}
+.menuItemDanger,
+.menuItemDanger:hover {
+  color: var(--entgra-danger);
+}
+.menuItemDanger:hover {
+  background: var(--entgra-danger-soft);
+}
+
+/* ===== Page header ===== */
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 24px 26px;
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+}
+.pageMain {
+  min-width: 0;
+}
+.pageCrumb {
+  margin-bottom: 10px;
+}
+.pageTitle {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--entgra-ash-900);
+}
+.pageDescription {
+  font-size: 13.5px;
+  color: var(--entgra-ash-400);
+  margin: 5px 0 0;
+  max-width: 460px;
+  line-height: 1.5;
+}
+.pageActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+}

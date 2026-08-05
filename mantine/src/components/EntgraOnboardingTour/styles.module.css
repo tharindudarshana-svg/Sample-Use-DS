@@ -1,0 +1,101 @@
+.highlight {
+  position: fixed;
+  border-radius: 10px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--entgra-accent) 30%, transparent);
+  pointer-events: none;
+  z-index: 900;
+  transition: top 0.16s ease, left 0.16s ease, width 0.16s ease, height 0.16s ease;
+}
+
+.bubble {
+  position: fixed;
+  width: 280px;
+  max-width: calc(100vw - 32px);
+  background: var(--entgra-ash-900);
+  color: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: var(--entgra-shadow-4);
+  z-index: 901;
+  font-family: var(--entgra-font-base);
+  animation: entgra-pop-in 0.16s ease;
+}
+
+.arrow {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: var(--entgra-ash-900);
+  transform: rotate(45deg);
+}
+
+.arrowTop {
+  top: -6px;
+  left: 30px;
+}
+
+.arrowBottom {
+  bottom: -6px;
+  left: 30px;
+}
+
+.title {
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.description {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0 0 14px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stepLabel {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.skipBtn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.skipBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.nextBtn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--entgra-ash-900);
+}
+
+.nextBtn:hover {
+  opacity: 0.9;
+}

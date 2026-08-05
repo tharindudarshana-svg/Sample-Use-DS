@@ -1,0 +1,66 @@
+.stack {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--entgra-ash-900);
+  color: #fff;
+  padding: 13px 16px;
+  border-radius: 13px;
+  box-shadow: var(--entgra-shadow-4);
+  min-width: 280px;
+  max-width: 360px;
+  font-family: var(--entgra-font-base);
+  animation: entgra-toast-in 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+  pointer-events: auto;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+}
+/* Brighter than the semantic tokens on purpose — these read against the
+   toast's dark surface, not the light card surfaces the tokens are tuned for. */
+.success {
+  background: #4ade80;
+}
+.error {
+  background: #f87171;
+}
+.info {
+  background: #60a5fa;
+}
+.warning {
+  background: #fbbf24;
+}
+
+.message {
+  font-size: 13.5px;
+  font-weight: 500;
+  flex: 1;
+}
+
+.close {
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 2px;
+  flex: none;
+  display: inline-flex;
+}
+.close:hover {
+  color: #fff;
+}

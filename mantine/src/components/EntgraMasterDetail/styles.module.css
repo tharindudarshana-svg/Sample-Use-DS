@@ -1,0 +1,118 @@
+.shell {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  display: flex;
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.listPane {
+  flex: none;
+  border-right: 1px solid var(--entgra-ash-100);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.searchWrap {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--entgra-ash-100);
+}
+
+.searchField {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--entgra-ash-400);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  font-family: var(--entgra-font-base);
+  font-size: 12.5px;
+  padding: 8px 10px 8px 32px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  outline: none;
+  box-sizing: border-box;
+  background: #fff;
+  color: var(--entgra-ash-900);
+}
+.searchInput:focus {
+  border-color: var(--entgra-accent);
+}
+
+.rows {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.row {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+  cursor: pointer;
+}
+.row:hover {
+  background: var(--entgra-ash-25);
+}
+.row:focus-visible {
+  outline: 2px solid var(--entgra-accent);
+  outline-offset: -2px;
+}
+.rowSelected {
+  background: var(--entgra-accent-soft);
+}
+
+.detailPane {
+  flex: 1;
+  padding: 26px;
+  overflow-y: auto;
+  min-width: 0;
+}
+
+.empty {
+  color: var(--entgra-ash-400);
+  font-size: 13.5px;
+}
+
+.backBtn {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-600);
+  padding: 0 0 16px;
+}
+
+@media (max-width: 720px) {
+  .shell {
+    flex-direction: column;
+  }
+  .listPane {
+    width: 100% !important;
+    border-right: 0;
+    border-bottom: 1px solid var(--entgra-ash-100);
+  }
+  .backBtn {
+    display: inline-flex;
+  }
+  .shell[data-mobile-view='list'] .detailPane {
+    display: none;
+  }
+  .shell[data-mobile-view='detail'] .listPane {
+    display: none;
+  }
+}

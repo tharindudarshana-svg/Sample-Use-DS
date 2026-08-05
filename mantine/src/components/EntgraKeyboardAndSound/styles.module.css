@@ -1,0 +1,108 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  padding: 22px;
+  box-shadow: var(--entgra-shadow-1);
+  font-family: var(--entgra-font-base);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.switchRow {
+  margin: 0;
+}
+
+.description {
+  font-size: 12.5px;
+  color: var(--entgra-ash-400);
+  line-height: 1.5;
+  margin: 0 0 14px;
+}
+
+.previewGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.previewBtn {
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 11px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  color: var(--entgra-ash-700);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.previewBtn:hover {
+  background: var(--entgra-ash-25);
+}
+
+.previewSuccess {
+  color: var(--entgra-success);
+}
+
+.previewError {
+  color: var(--entgra-danger);
+}
+
+/* --- shortcut reference --- */
+.refTitle {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  margin-bottom: 10px;
+}
+
+.refRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.refRow + .refRow {
+  margin-top: 11px;
+}
+
+.refDescription {
+  font-size: 13px;
+  color: var(--entgra-ash-600);
+}
+
+.refChips {
+  display: flex;
+  gap: 4px;
+  flex: none;
+}
+
+.kbd {
+  font-family: var(--entgra-font-mono);
+  font-size: 11px;
+  background: var(--entgra-ash-50);
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 5px;
+  padding: 2px 7px;
+  color: var(--entgra-ash-600);
+}

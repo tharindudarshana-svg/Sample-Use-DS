@@ -1,0 +1,51 @@
+.trigger {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13.5px;
+  padding: 10px 16px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-ash-900);
+  border: 1px solid var(--entgra-ash-200);
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.trigger:hover {
+  background: var(--entgra-ash-50);
+}
+.chevron {
+  color: var(--entgra-ash-400);
+}
+
+.dropdown {
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 14px;
+  box-shadow: var(--entgra-shadow-3);
+  padding: 6px;
+  animation: entgra-pop-in 0.14s ease;
+}
+
+.item {
+  border-radius: 9px;
+  padding: 9px 11px;
+}
+
+.itemLabel {
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  color: var(--entgra-ash-700);
+}
+
+.itemDanger .itemLabel {
+  color: var(--entgra-danger);
+}
+.itemDanger:hover {
+  background: var(--entgra-danger-soft);
+}
+
+.divider {
+  margin: 5px 8px;
+  border-top-color: var(--entgra-ash-50);
+}

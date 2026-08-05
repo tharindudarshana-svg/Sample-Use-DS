@@ -1,0 +1,155 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+  font-family: var(--entgra-font-base);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.layerToggle {
+  display: inline-flex;
+  background: var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) - 2px);
+  padding: 3px;
+  gap: 3px;
+}
+.layerBtn {
+  border: 0;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 6px 13px;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--entgra-ash-500);
+}
+.layerBtnActive {
+  background: #fff;
+  color: var(--entgra-ash-900);
+  font-weight: 600;
+  box-shadow: var(--entgra-shadow-1);
+}
+
+.canvas {
+  position: relative;
+  background: var(--entgra-ash-100);
+  overflow: hidden;
+}
+.placeholder {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(var(--entgra-ash-200) 1px, transparent 1px),
+    linear-gradient(90deg, var(--entgra-ash-200) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.mapSlot {
+  position: absolute;
+  inset: 0;
+}
+
+.marker {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: var(--entgra-shadow-2);
+  padding: 0;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition: transform 0.14s ease;
+}
+.marker:hover {
+  transform: translate(-50%, -50%) scale(1.15);
+}
+.markerSelected {
+  outline: 2px solid var(--entgra-ash-900);
+  outline-offset: 2px;
+}
+
+.tone-accent {
+  background: var(--entgra-accent);
+}
+.tone-success {
+  background: var(--entgra-success);
+}
+.tone-danger {
+  background: var(--entgra-danger);
+}
+.tone-warning {
+  background: var(--entgra-warning);
+}
+.tone-neutral {
+  background: var(--entgra-ash-400);
+}
+
+.legend {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 11px;
+  padding: 10px 14px;
+  box-shadow: var(--entgra-shadow-2);
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+}
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--entgra-ash-600);
+}
+.legendDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.selectedCard {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 220px;
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: var(--entgra-shadow-3);
+  animation: entgra-pop-in 0.16s ease;
+}
+.selectedTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.selectedMeta {
+  font-size: 11.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 2px;
+}
+.selectedDetail {
+  margin-top: 9px;
+  font-size: 12px;
+  color: var(--entgra-ash-600);
+}

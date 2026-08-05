@@ -1,0 +1,100 @@
+.link {
+  font-family: var(--entgra-font-base);
+  color: var(--entgra-accent);
+  text-decoration: none;
+  cursor: pointer;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+.inline {
+  font-weight: 500;
+  font-size: inherit;
+}
+
+.reference {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  font-weight: 500;
+  width: fit-content;
+}
+.reference:hover {
+  text-decoration: none;
+  opacity: 0.82;
+}
+.referenceGlyph {
+  flex: none;
+}
+
+.contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: var(--entgra-ash-600);
+  width: fit-content;
+}
+.contact:hover {
+  text-decoration: none;
+  color: var(--entgra-ash-900);
+}
+.contactIcon {
+  flex: none;
+  color: var(--entgra-accent);
+}
+
+.action {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--entgra-accent);
+}
+.action:hover {
+  text-decoration: none;
+  opacity: 0.82;
+}
+
+.tile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 14px;
+  box-shadow: var(--entgra-shadow-1);
+  width: 220px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: box-shadow 0.14s ease, transform 0.14s ease;
+}
+.tile:hover {
+  box-shadow: var(--entgra-shadow-2);
+  transform: translateY(-1px);
+}
+.tileIcon {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 10px;
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tileTitle {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.tileDesc {
+  display: block;
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+  margin-top: 1px;
+}

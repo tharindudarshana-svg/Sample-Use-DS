@@ -1,0 +1,95 @@
+.popoverDropdown {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.defaultTrigger {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--entgra-ash-700);
+  background: transparent;
+  border: 0;
+  padding: 8px 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.defaultTrigger:hover {
+  color: var(--entgra-ash-900);
+}
+.triggerChevron {
+  transition: transform 0.14s ease;
+  color: var(--entgra-ash-400);
+}
+.triggerChevronOpen {
+  transform: rotate(180deg);
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 8px);
+  box-shadow: var(--entgra-shadow-3);
+  padding: 26px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 26px;
+  max-width: 820px;
+}
+
+.column {
+  min-width: 0;
+}
+
+.columnLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  margin-bottom: 12px;
+}
+
+.link {
+  display: block;
+  font-size: 13.5px;
+  color: var(--entgra-ash-700);
+  padding: 5px 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+.link:hover {
+  color: var(--entgra-accent);
+}
+
+.helpPanel {
+  background: var(--entgra-ash-50);
+  border-radius: 14px;
+  padding: 16px;
+}
+.helpTitle {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 5px;
+  color: var(--entgra-ash-900);
+}
+.helpBody {
+  font-size: 12.5px;
+  color: var(--entgra-ash-500);
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+.helpLink {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--entgra-accent);
+  text-decoration: none;
+  cursor: pointer;
+}
+.helpLink:hover {
+  opacity: 0.78;
+}

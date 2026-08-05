@@ -1,0 +1,44 @@
+.root {
+  gap: 9px;
+}
+
+.separator {
+  color: var(--entgra-ash-300);
+  font-size: 13.5px;
+}
+
+.item {
+  font-size: 13.5px;
+  color: var(--entgra-ash-400);
+  text-decoration: none;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-family: var(--entgra-font-base);
+}
+
+.item:hover {
+  color: var(--entgra-ash-600);
+}
+
+.itemCurrent {
+  font-size: 13.5px;
+  color: var(--entgra-ash-900);
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+}

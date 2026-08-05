@@ -1,0 +1,94 @@
+.alert {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-family: var(--entgra-font-base);
+}
+
+.icon {
+  flex: none;
+  margin-top: 1px;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.desc {
+  font-size: 13px;
+  margin-top: 2px;
+  line-height: 1.5;
+}
+
+.dismiss {
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+  flex: none;
+  padding: 2px;
+  opacity: 0.6;
+}
+.dismiss:hover {
+  opacity: 1;
+}
+
+.info {
+  background: var(--entgra-info-soft);
+  border: 1px solid color-mix(in srgb, var(--entgra-info) 22%, #fff);
+  color: var(--entgra-info);
+}
+.info .title,
+.info .icon,
+.info .dismiss {
+  color: var(--entgra-info);
+}
+.info .desc {
+  color: color-mix(in srgb, var(--entgra-info) 68%, #12161d);
+}
+
+.success {
+  background: var(--entgra-success-soft);
+  border: 1px solid color-mix(in srgb, var(--entgra-success) 22%, #fff);
+}
+.success .title,
+.success .icon,
+.success .dismiss {
+  color: var(--entgra-success);
+}
+.success .desc {
+  color: color-mix(in srgb, var(--entgra-success) 68%, #12161d);
+}
+
+.warning {
+  background: var(--entgra-warning-soft);
+  border: 1px solid color-mix(in srgb, var(--entgra-warning) 22%, #fff);
+}
+.warning .title,
+.warning .icon,
+.warning .dismiss {
+  color: var(--entgra-warning);
+}
+.warning .desc {
+  color: color-mix(in srgb, var(--entgra-warning) 68%, #12161d);
+}
+
+.danger {
+  background: var(--entgra-danger-soft);
+  border: 1px solid color-mix(in srgb, var(--entgra-danger) 22%, #fff);
+}
+.danger .title,
+.danger .icon,
+.danger .dismiss {
+  color: var(--entgra-danger);
+}
+.danger .desc {
+  color: color-mix(in srgb, var(--entgra-danger) 68%, #12161d);
+}

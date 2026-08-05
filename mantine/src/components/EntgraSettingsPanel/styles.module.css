@@ -1,0 +1,97 @@
+.panel {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  display: flex;
+  flex-wrap: wrap;
+  font-family: var(--entgra-font-base);
+  overflow: hidden;
+}
+
+.nav {
+  width: 200px;
+  flex: none;
+  border-right: 1px solid var(--entgra-ash-50);
+  padding: 14px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  color: var(--entgra-ash-600);
+  cursor: pointer;
+  margin-bottom: 3px;
+  background: transparent;
+  border: 0;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+}
+
+.navItem:hover {
+  background: var(--entgra-ash-50);
+}
+
+.navItemActive {
+  font-weight: 600;
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+}
+
+.content {
+  flex: 1;
+  min-width: 260px;
+  padding: 24px 28px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  margin: 22px 0 4px;
+}
+
+.sectionTitle:first-child {
+  margin-top: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  row-gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--entgra-ash-50);
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.rowText {
+  flex: 1 1 180px;
+  min-width: 180px;
+}
+
+.rowLabel {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.rowDescription {
+  font-size: 12.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 2px;
+}
+
+.rowControl {
+  flex: none;
+}

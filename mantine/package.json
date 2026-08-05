@@ -1,0 +1,49 @@
+{
+  "name": "@entgra-ui/mantine",
+  "version": "1.0.0",
+  "description": "Entgra Ash design system component library, built on Mantine.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/types.d.ts",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "scripts": {
+    "build": "rimraf dist && babel src --out-dir dist --extensions \".ts,.tsx,.js\" --copy-files --ignore \"src/**/*.test.*\" && node scripts/postbuild-types.mjs",
+    "build:types": "tsc -p tsconfig.json",
+    "watch": "babel src --out-dir dist --extensions \".ts,.tsx,.js\" --copy-files --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit false --emitDeclarationOnly false --noEmitOnError false --pretty",
+    "lint:structure": "node scripts/check-structure.mjs"
+  },
+  "peerDependencies": {
+    "@mantine/core": "^7.0.0",
+    "@mantine/hooks": "^7.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {
+    "@tabler/icons-react": "^3.0.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.24.0",
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "@babel/preset-react": "^7.24.0",
+    "@babel/preset-typescript": "^7.24.0",
+    "@mantine/core": "^7.10.0",
+    "@mantine/hooks": "^7.10.0",
+    "@tabler/icons-react": "^3.5.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.4.0"
+  }
+}

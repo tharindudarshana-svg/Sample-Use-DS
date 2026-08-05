@@ -1,0 +1,105 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  padding: 44px;
+  max-width: 440px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.iconTile {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--entgra-accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--entgra-accent);
+  margin: 0 auto 18px;
+}
+
+.title {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--entgra-ash-900);
+}
+
+.description {
+  font-size: 13.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 6px;
+  margin-bottom: 26px;
+  line-height: 1.5;
+}
+.description strong {
+  color: var(--entgra-ash-700);
+  font-weight: 600;
+}
+
+.errorText {
+  font-size: 12.5px;
+  color: var(--entgra-danger);
+  background: var(--entgra-danger-soft);
+  border-radius: 9px;
+  padding: 9px 12px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.digits {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.digitInput {
+  width: 42px;
+  height: 52px;
+  text-align: center;
+  font-family: var(--entgra-font-mono);
+  font-size: 20px;
+  font-weight: 600;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  outline: none;
+  color: var(--entgra-ash-900);
+  background: #fff;
+}
+.digitInput:focus {
+  border-color: var(--entgra-accent);
+  box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--entgra-accent) 20%, #fff);
+}
+.digitInputError {
+  border-color: var(--entgra-danger);
+}
+
+.verifyBtn {
+  margin-bottom: 14px;
+}
+
+.resendRow {
+  font-size: 13px;
+  color: var(--entgra-ash-400);
+}
+
+.resendCountdown {
+  color: var(--entgra-ash-300);
+  font-family: var(--entgra-font-mono);
+}
+
+.resendAction {
+  color: var(--entgra-accent);
+  font-weight: 600;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  padding: 0;
+}

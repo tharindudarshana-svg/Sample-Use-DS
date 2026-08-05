@@ -1,0 +1,93 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  padding: 22px 24px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.segmentGroup {
+  display: inline-flex;
+  background: var(--entgra-ash-50);
+  border-radius: calc(var(--entgra-radius) - 2px);
+  padding: 3px;
+  gap: 3px;
+}
+.segmentBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 500;
+  font-size: 12.5px;
+  padding: 6px 13px;
+  border-radius: calc(var(--entgra-radius) - 4px);
+  border: 0;
+  background: transparent;
+  color: var(--entgra-ash-500);
+}
+.segmentBtnActive {
+  font-weight: 600;
+  background: #fff;
+  color: var(--entgra-ash-900);
+  box-shadow: var(--entgra-shadow-1);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+}
+.colLabel {
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.colValue {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--entgra-ash-900);
+}
+.colValueMuted {
+  color: var(--entgra-ash-400);
+}
+.colValuePositive {
+  color: var(--entgra-success);
+}
+.colValueNegative {
+  color: var(--entgra-danger);
+}
+.track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--entgra-ash-100);
+  margin-top: 10px;
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+}
+.fillCurrent {
+  background: var(--entgra-accent);
+}
+.fillPrevious {
+  background: var(--entgra-ash-300);
+}
+.varianceCaption {
+  font-size: 12.5px;
+  color: var(--entgra-ash-500);
+  margin-top: 10px;
+}

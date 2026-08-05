@@ -1,0 +1,11 @@
+.targetWrap {
+  display: inline-flex;
+  cursor: pointer;
+}
+
+.dropdown {
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 14px;
+  box-shadow: var(--entgra-shadow-3);
+  padding: 16px;
+}

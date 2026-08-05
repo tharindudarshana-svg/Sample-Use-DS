@@ -1,0 +1,60 @@
+.wrapper {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+  min-height: 230px;
+}
+
+.tabsRoot {
+  --tabs-list-border-width: 0;
+}
+
+.list {
+  width: 210px;
+  flex: none;
+  border-right: 1px solid var(--entgra-ash-50);
+  padding: 14px;
+  gap: 2px;
+}
+
+.tab {
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--entgra-ash-600);
+  padding: 10px 12px;
+  border-radius: var(--entgra-radius);
+  border: 0;
+}
+.tab:hover {
+  background: var(--entgra-ash-50);
+  color: var(--entgra-ash-900);
+}
+.tab[data-active] {
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent-700);
+  font-weight: 600;
+}
+
+.panelWrap {
+  flex: 1;
+}
+
+.panel {
+  padding: 26px;
+}
+
+.panelTitle {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--entgra-ash-900);
+}
+
+.panelBody {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--entgra-ash-500);
+}

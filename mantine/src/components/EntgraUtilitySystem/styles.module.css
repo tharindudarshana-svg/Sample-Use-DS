@@ -1,0 +1,269 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  padding: 22px;
+  box-shadow: var(--entgra-shadow-1);
+  font-family: var(--entgra-font-base);
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  margin-bottom: 14px;
+}
+
+/* --- theme/locale --- */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.row + .row {
+  margin-top: 14px;
+}
+
+.rowLabel {
+  font-size: 13.5px;
+  color: var(--entgra-ash-600);
+}
+
+.segmented {
+  display: inline-flex;
+  background: var(--entgra-ash-50);
+  border-radius: 9px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.segment {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 6px 11px;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--entgra-ash-500);
+}
+
+.segmentActive {
+  background: #fff;
+  color: var(--entgra-ash-900);
+  font-weight: 600;
+  box-shadow: var(--entgra-shadow-1);
+}
+
+.select {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 8px 30px 8px 12px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 9px;
+  appearance: none;
+  background: #fff;
+  color: var(--entgra-ash-900);
+  cursor: pointer;
+}
+
+.selectWrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.selectChevron {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--entgra-ash-400);
+}
+
+/* --- session timeout --- */
+.timeoutBox {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--entgra-warning-soft);
+  border: 1px solid color-mix(in srgb, var(--entgra-warning) 30%, #fff);
+}
+
+.timeoutIcon {
+  flex: none;
+  margin-top: 1px;
+  color: var(--entgra-warning);
+}
+
+.timeoutBody {
+  flex: 1;
+}
+
+.timeoutTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-warning);
+}
+
+.timeoutMessage {
+  font-size: 12.5px;
+  color: color-mix(in srgb, var(--entgra-warning) 85%, #000);
+  margin: 2px 0 10px;
+}
+
+.timeoutActions {
+  display: flex;
+  gap: 8px;
+}
+
+.timeoutStay {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 12.5px;
+  padding: 7px 13px;
+  border-radius: 9px;
+  background: var(--entgra-warning);
+  color: #fff;
+}
+
+.timeoutLogout {
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 12.5px;
+  padding: 7px 13px;
+  border-radius: 9px;
+  background: #fff;
+  color: color-mix(in srgb, var(--entgra-warning) 85%, #000);
+  border: 1px solid color-mix(in srgb, var(--entgra-warning) 35%, #fff);
+}
+
+/* --- keyboard shortcuts sheet --- */
+.sheetGroup + .sheetGroup {
+  margin-top: 20px;
+}
+
+.sheetGroupTitle {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  margin-bottom: 10px;
+}
+
+.sheetRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 0;
+}
+
+.sheetDescription {
+  font-size: 13px;
+  color: var(--entgra-ash-600);
+}
+
+.keyChips {
+  display: flex;
+  gap: 4px;
+}
+
+.kbd {
+  font-family: var(--entgra-font-mono);
+  font-size: 11px;
+  background: var(--entgra-ash-50);
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 5px;
+  padding: 2px 7px;
+  color: var(--entgra-ash-600);
+}
+
+/* --- help widget --- */
+.launcher {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--entgra-accent);
+  color: #fff;
+  padding: 9px 16px 9px 12px;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--entgra-accent) 40%, transparent);
+  cursor: pointer;
+  border: 0;
+  font-family: var(--entgra-font-base);
+  z-index: 500;
+}
+
+.launcherIcon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.launcherLabel {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.helpPanel {
+  position: fixed;
+  right: 22px;
+  bottom: 84px;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  max-height: min(480px, calc(100vh - 120px));
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: var(--entgra-shadow-4);
+  z-index: 500;
+  animation: entgra-pop-in 0.16s ease;
+  font-family: var(--entgra-font-base);
+}
+
+.helpPanelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+}
+
+.helpPanelTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.helpPanelClose {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--entgra-ash-400);
+  font-size: 15px;
+  line-height: 1;
+  padding: 2px;
+}
+
+.helpPanelBody {
+  padding: 16px;
+}

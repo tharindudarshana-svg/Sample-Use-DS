@@ -1,0 +1,88 @@
+.sidebar {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  padding: 18px;
+  flex: none;
+  box-sizing: border-box;
+}
+@media (max-width: 720px) {
+  .sidebar {
+    width: 100% !important;
+  }
+}
+
+.title {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  margin-bottom: 12px;
+}
+
+.group {
+  margin-bottom: 16px;
+}
+.groupLast {
+  margin-bottom: 0;
+}
+.groupHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: var(--entgra-font-base);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--entgra-ash-700);
+  margin-bottom: 8px;
+}
+.groupChevron {
+  color: var(--entgra-ash-400);
+  transition: transform 0.14s ease;
+}
+.groupChevronOpen {
+  transform: rotate(180deg);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--entgra-ash-600);
+  cursor: pointer;
+}
+.optionMain {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.box {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  border: 1px solid var(--entgra-ash-300);
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.boxChecked {
+  background: var(--entgra-accent);
+  border-color: var(--entgra-accent);
+}
+.count {
+  color: var(--entgra-ash-400);
+}

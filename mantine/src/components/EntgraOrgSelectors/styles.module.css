@@ -1,0 +1,131 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 4px);
+  padding: 16px;
+  box-shadow: var(--entgra-shadow-1);
+  width: 320px;
+  max-width: 100%;
+  font-family: var(--entgra-font-base);
+}
+
+.cardLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  margin-bottom: 12px;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  cursor: pointer;
+  background: #fff;
+  font-family: inherit;
+  text-align: left;
+}
+
+.trigger:hover {
+  background: var(--entgra-ash-25);
+}
+
+.triggerOpen {
+  border-color: var(--entgra-accent);
+}
+
+.triggerLeft {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.tile {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 9px;
+  background: var(--entgra-accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.tileNeutral {
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+  font-weight: 700;
+}
+
+.tileImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.triggerText {
+  min-width: 0;
+}
+
+.triggerName {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.triggerSub {
+  font-size: 11.5px;
+  color: var(--entgra-ash-400);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chevron {
+  flex: none;
+  color: var(--entgra-ash-400);
+  transition: transform 0.14s ease;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  padding: 6px;
+  min-width: 280px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 10px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.optionActive {
+  background: var(--entgra-accent-soft);
+}
+
+.check {
+  margin-left: auto;
+  flex: none;
+  color: var(--entgra-accent);
+}

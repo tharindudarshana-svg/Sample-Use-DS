@@ -1,0 +1,463 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+  flex-wrap: wrap;
+  row-gap: 12px;
+}
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.title {
+  font-size: 15px;
+  font-weight: 600;
+}
+.activeBadge {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+  white-space: nowrap;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  row-gap: 9px;
+}
+
+.searchPill {
+  display: flex;
+  align-items: stretch;
+  width: 280px;
+  flex: none;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  overflow: hidden;
+}
+.searchInputWrap {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--entgra-ash-400);
+  pointer-events: none;
+}
+.searchInput {
+  width: 100%;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  color: var(--entgra-ash-900);
+  padding: 8px 12px 8px 34px;
+  border: 0;
+  background: transparent;
+  outline: none;
+  box-sizing: border-box;
+}
+.searchBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 14px;
+  background: var(--entgra-ash-50);
+  color: var(--entgra-ash-700);
+  border: 0;
+  border-left: 1px solid var(--entgra-ash-100);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  flex: none;
+}
+
+.toolbarBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-ash-700);
+  border: 1px solid var(--entgra-ash-200);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  position: relative;
+}
+.toolbarBtnActive {
+  background: #fff;
+  color: #12161d;
+  border-color: #12161d;
+}
+.toolbarBtnOpen {
+  background: #12161d;
+  color: #fff;
+  border-color: #12161d;
+}
+.activeDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+.countBadge {
+  font-size: 10.5px;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--entgra-accent);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.toolbarBtnOpen .countBadge {
+  background: #fff;
+  color: #12161d;
+}
+
+.dropdownAnchor {
+  position: relative;
+  flex: none;
+}
+.dropdownPanel {
+  position: absolute;
+  top: calc(100% + 8px);
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 14px;
+  box-shadow: var(--entgra-shadow-3);
+  padding: 6px;
+  z-index: 6;
+  animation: entgra-pop-in 0.14s ease;
+}
+.dropdownPanel.left {
+  left: 0;
+}
+.dropdownPanel.right {
+  right: 0;
+}
+
+.sortOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--entgra-ash-700);
+}
+.sortOption:hover {
+  background: var(--entgra-ash-50);
+}
+.sortOptionActive {
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.viewsPanel {
+  width: 280px;
+  padding: 10px;
+}
+.viewsCaption {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  padding: 4px 8px 8px;
+}
+.viewRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 8px;
+  border-radius: 9px;
+}
+.viewRow:hover {
+  background: var(--entgra-ash-50);
+}
+.viewMain {
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+.viewName {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.viewMeta {
+  font-size: 11.5px;
+  color: var(--entgra-ash-400);
+  margin-top: 1px;
+}
+.viewDelete {
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+  color: var(--entgra-ash-300);
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.viewsDivider {
+  height: 1px;
+  background: var(--entgra-ash-50);
+  margin: 8px 4px;
+}
+.viewSaveRow {
+  display: flex;
+  gap: 7px;
+  padding: 4px 4px 2px;
+}
+.viewNameInput {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  padding: 8px 11px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 9px;
+  outline: none;
+}
+.viewSaveBtn {
+  border: 0;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 12.5px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  background: var(--entgra-accent);
+  color: #fff;
+  white-space: nowrap;
+}
+
+.exportPanel {
+  width: 280px;
+  max-height: 520px;
+  overflow-y: auto;
+  padding: 16px;
+}
+.exportHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.exportTitle {
+  font-size: 14px;
+  font-weight: 600;
+}
+.exportClose {
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+  color: var(--entgra-ash-400);
+  font-size: 13px;
+  padding: 2px;
+}
+.exportSectionLabel {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  margin-bottom: 8px;
+}
+.exportFormats {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.exportFormatCard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--entgra-ash-100);
+  cursor: pointer;
+  color: var(--entgra-ash-500);
+}
+.exportFormatCardActive {
+  border-color: var(--entgra-accent);
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent);
+}
+.exportFormatName {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 6px;
+  color: var(--entgra-ash-900);
+}
+.exportFormatDesc {
+  font-size: 11px;
+  color: var(--entgra-ash-400);
+}
+.exportColsHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--entgra-ash-700);
+}
+.exportColsHeaderOpen {
+  border-radius: 10px 10px 0 0;
+}
+.exportColsChevron {
+  color: var(--entgra-ash-400);
+}
+.exportColsChevronOpen {
+  transform: rotate(180deg);
+}
+.exportColsBody {
+  border: 1px solid var(--entgra-ash-100);
+  border-top: 0;
+  border-radius: 0 0 10px 10px;
+  margin-top: -1px;
+  padding: 10px 12px 12px;
+}
+.exportColsToggleAll {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+.exportColsToggleAllBtn {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--entgra-accent);
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+}
+.exportColsList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.exportColRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: var(--entgra-ash-25);
+  cursor: pointer;
+}
+.exportColLabel {
+  font-size: 13px;
+  color: var(--entgra-ash-700);
+  font-weight: 500;
+}
+.box {
+  width: 17px;
+  height: 17px;
+  border-radius: 5px;
+  border: 1.5px solid var(--entgra-ash-300);
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.boxChecked {
+  background: var(--entgra-accent);
+  border-color: var(--entgra-accent);
+}
+.exportRowCount {
+  font-size: 11.5px;
+  color: var(--entgra-ash-400);
+  margin: 12px 0 10px;
+}
+.exportDownloadBtn {
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 10px;
+  border-radius: 10px;
+  background: var(--entgra-accent);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.chipsRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+}
+.chipsRowLabel {
+  font-size: 12.5px;
+  color: var(--entgra-ash-400);
+}
+.clearAllLink {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--entgra-accent);
+  background: transparent;
+  border: 0;
+  padding: 4px 6px;
+}
+
+.filterPanel {
+  padding: 18px;
+  background: var(--entgra-ash-25);
+  border-bottom: 1px solid var(--entgra-ash-50);
+  animation: entgra-pop-in 0.16s ease;
+}
+
+.content {
+  overflow-x: auto;
+}

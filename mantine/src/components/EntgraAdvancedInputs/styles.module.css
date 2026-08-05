@@ -1,0 +1,355 @@
+.fieldBlock {
+  display: block;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--entgra-ash-700);
+  margin-bottom: 7px;
+}
+.labelError {
+  color: var(--entgra-danger);
+}
+
+.helper {
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+  margin-top: 6px;
+}
+.helperError {
+  color: var(--entgra-danger);
+}
+
+/* shared box chrome — currency / stepper / lookup share this look */
+.affixBox,
+.stepperBox {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  overflow: hidden;
+  background: #fff;
+}
+.affixBoxFocus {
+  border-color: var(--entgra-accent);
+  box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--entgra-accent) 20%, #fff);
+}
+.affixBoxError {
+  border-color: var(--entgra-danger) !important;
+}
+.affixBoxDisabled {
+  background: var(--entgra-ash-50);
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.affix {
+  padding: 11px 12px;
+  background: var(--entgra-ash-50);
+  font-size: 13px;
+  color: var(--entgra-ash-500);
+  flex: none;
+}
+.affixLeft {
+  border-right: 1px solid var(--entgra-ash-100);
+}
+.affixRight {
+  border-left: 1px solid var(--entgra-ash-100);
+}
+
+.currencyInput {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--entgra-font-mono);
+  font-size: 14px;
+  padding: 11px 14px;
+  border: 0;
+  outline: none;
+  background: transparent;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* stepper */
+.stepperBtn {
+  cursor: pointer;
+  font-family: inherit;
+  width: 42px;
+  align-self: stretch;
+  border: 0;
+  background: var(--entgra-ash-50);
+  color: var(--entgra-ash-600);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.stepperBtn:hover:not(:disabled) {
+  background: var(--entgra-ash-100);
+}
+.stepperBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.stepperInput {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--entgra-font-mono);
+  font-size: 14px;
+  padding: 11px;
+  border: 0;
+  border-left: 1px solid var(--entgra-ash-100);
+  border-right: 1px solid var(--entgra-ash-100);
+  outline: none;
+  text-align: center;
+  background: transparent;
+}
+.stepperInput:disabled {
+  color: var(--entgra-ash-400);
+}
+
+/* lookup */
+.lookupWrap {
+  position: relative;
+}
+.lookupIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--entgra-ash-400);
+  pointer-events: none;
+}
+.lookupInput {
+  width: 100%;
+  font-family: var(--entgra-font-base);
+  font-size: 14px;
+  padding: 11px 14px 11px 36px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  outline: none;
+  background: #fff;
+}
+.lookupInput:focus {
+  border-color: var(--entgra-accent);
+  box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--entgra-accent) 18%, #fff);
+}
+.lookupInputOpen {
+  border-color: var(--entgra-accent);
+  box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--entgra-accent) 18%, #fff);
+}
+.lookupDropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 12px;
+  box-shadow: var(--entgra-shadow-3);
+  padding: 5px;
+  z-index: 5;
+  max-height: 260px;
+  overflow-y: auto;
+}
+.lookupStatus {
+  padding: 9px 11px;
+  font-size: 13px;
+  color: var(--entgra-ash-400);
+}
+.lookupOption {
+  padding: 9px 11px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--entgra-ash-600);
+  cursor: pointer;
+}
+.lookupOption:hover {
+  background: var(--entgra-ash-50);
+}
+.lookupOptionLabel {
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.lookupOptionMeta {
+  color: var(--entgra-ash-400);
+}
+
+/* tag input */
+.tagWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  cursor: text;
+  background: #fff;
+}
+.tagWrap:focus-within {
+  border-color: var(--entgra-accent);
+  box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--entgra-accent) 18%, #fff);
+}
+.tagInput {
+  flex: 1;
+  min-width: 80px;
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  padding: 5px;
+  border: 0;
+  outline: none;
+  background: transparent;
+}
+
+/* rating */
+.ratingRow {
+  display: inline-flex;
+  gap: 5px;
+}
+.ratingRowStatic .star {
+  cursor: default;
+}
+.star {
+  cursor: pointer;
+  color: var(--entgra-ash-300);
+  transition: color 0.1s ease;
+}
+.starActive {
+  color: var(--entgra-accent);
+}
+
+/* slider */
+.slider {
+  margin-top: 12px;
+}
+.sliderTrack {
+  background: var(--entgra-ash-100);
+}
+.sliderBar {
+  background: var(--entgra-accent);
+}
+.sliderThumb {
+  border-color: var(--entgra-accent);
+  background: #fff;
+  width: 16px;
+  height: 16px;
+}
+
+/* file upload */
+.dropzone {
+  border: 1.5px dashed var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  padding: 26px;
+  text-align: center;
+  background: var(--entgra-ash-25);
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.dropzone:hover {
+  border-color: var(--entgra-ash-300);
+}
+.dropzoneActive {
+  border-color: var(--entgra-accent);
+  background: var(--entgra-accent-soft);
+}
+.dropzoneIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+}
+.dropzoneText {
+  font-size: 13.5px;
+  color: var(--entgra-ash-700);
+}
+.dropzoneLink {
+  color: var(--entgra-accent);
+  font-weight: 600;
+}
+.dropzoneHint {
+  font-size: 12px;
+  color: var(--entgra-ash-400);
+  margin-top: 3px;
+}
+.hiddenInput {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  pointer-events: none;
+}
+
+.fileList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+.fileRow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 13px;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: var(--entgra-radius);
+}
+.fileIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.fileIcon_danger {
+  background: var(--entgra-danger-soft);
+  color: var(--entgra-danger);
+}
+.fileIcon_info {
+  background: var(--entgra-info-soft);
+  color: var(--entgra-info);
+}
+.fileIcon_neutral {
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-500);
+}
+.fileInfo {
+  flex: 1;
+  min-width: 0;
+}
+.fileName {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--entgra-ash-900);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fileSize {
+  font-size: 11.5px;
+  color: var(--entgra-ash-400);
+}
+.fileRemove {
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+  color: var(--entgra-ash-300);
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.fileRemove:hover {
+  color: var(--entgra-ash-600);
+}

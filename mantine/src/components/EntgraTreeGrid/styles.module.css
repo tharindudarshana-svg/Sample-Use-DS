@@ -1,0 +1,74 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.headRow {
+  background: var(--entgra-ash-50);
+}
+
+.th {
+  font-family: var(--entgra-font-base);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-500);
+  padding: 12px 18px;
+}
+
+.row {
+  border-top: 1px solid var(--entgra-ash-100);
+}
+.rowBranch {
+  cursor: pointer;
+}
+.rowBranch:hover {
+  background: var(--entgra-ash-25);
+}
+
+.td {
+  padding: 13px 18px;
+  font-size: 13.5px;
+  color: var(--entgra-ash-600);
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--entgra-ash-600);
+}
+.labelBranch {
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.caret {
+  flex: none;
+  color: var(--entgra-ash-500);
+  transition: transform 0.14s ease;
+}
+.caretCollapsed {
+  transform: rotate(-90deg);
+}
+.caretSpacer {
+  display: inline-block;
+  width: 14px;
+  flex: none;
+}

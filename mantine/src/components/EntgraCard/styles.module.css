@@ -1,0 +1,51 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+}
+
+.header {
+  padding: 20px 22px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--entgra-ash-400);
+  margin-top: 2px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+}
+
+.body {
+  font-size: 13.5px;
+  color: var(--entgra-ash-700);
+}
+
+.bodyPadded {
+  padding: 18px 22px;
+}
+
+.footer {
+  padding: 16px 22px;
+  background: var(--entgra-ash-50);
+  border-top: 1px solid var(--entgra-ash-50);
+  display: flex;
+  gap: 10px;
+}

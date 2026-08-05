@@ -1,0 +1,15 @@
+.box {
+  background: var(--entgra-ash-900);
+  color: #fff;
+  font-family: var(--entgra-font-base);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 7px 11px;
+  border-radius: 8px;
+  box-shadow: var(--entgra-shadow-3);
+}
+
+.arrow {
+  background: var(--entgra-ash-900);
+}
+

@@ -1,0 +1,63 @@
+.wrapper {
+  overflow-x: auto;
+  font-family: var(--entgra-font-base);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.headRow {
+  background: var(--entgra-ash-50);
+}
+
+.th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-500);
+  padding: 12px 22px;
+  white-space: nowrap;
+}
+
+.row {
+  border-top: 1px solid var(--entgra-ash-50);
+}
+.rowClickable {
+  cursor: pointer;
+}
+.rowClickable:hover {
+  background: var(--entgra-ash-25);
+}
+
+.td {
+  padding: 15px 22px;
+  font-size: 14px;
+  color: var(--entgra-ash-900);
+  vertical-align: middle;
+}
+
+.mono {
+  font-family: var(--entgra-font-mono);
+  font-size: 13px;
+  color: var(--entgra-ash-600);
+}
+
+.alignRight {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.alignCenter {
+  text-align: center;
+}
+
+.empty {
+  padding: 40px 22px;
+  text-align: center;
+  color: var(--entgra-ash-400);
+  font-size: 13.5px;
+}

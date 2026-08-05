@@ -1,0 +1,66 @@
+@keyframes entgra-skeleton-shimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.shimmer {
+  display: block;
+  flex: none;
+  background: linear-gradient(90deg, var(--entgra-ash-100) 25%, var(--entgra-ash-200) 37%, var(--entgra-ash-100) 63%);
+  background-size: 800px 100%;
+  animation: entgra-skeleton-shimmer 1.4s infinite linear;
+}
+
+.line {
+  border-radius: 6px;
+}
+
+.block {
+  border-radius: var(--entgra-radius);
+}
+
+.circle {
+  border-radius: 50%;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rowLines {
+  flex: 1;
+  min-width: 0;
+}
+
+.rowLine {
+  margin-bottom: 9px;
+}
+.rowLine:last-child {
+  margin-bottom: 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 18px;
+  box-shadow: var(--entgra-shadow-1);
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.cardAvatarRow {
+  margin-bottom: 22px;
+}
+
+.cardBodyLine {
+  margin-bottom: 12px;
+}
+.cardBodyLine:last-child {
+  margin-bottom: 0;
+}

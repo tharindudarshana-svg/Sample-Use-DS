@@ -1,0 +1,155 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 8px);
+  padding: 24px;
+  box-shadow: var(--entgra-shadow-1);
+  max-width: 460px;
+  font-family: var(--entgra-font-base);
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 12.5px;
+  color: var(--entgra-ash-400);
+  margin-bottom: 18px;
+}
+
+/* --- import: mapping rows --- */
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mapRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sourceHeader {
+  flex: 1;
+  font-size: 13px;
+  padding: 9px 12px;
+  background: var(--entgra-ash-50);
+  border-radius: 9px;
+  color: var(--entgra-ash-600);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.arrow {
+  flex: none;
+  color: var(--entgra-ash-400);
+}
+
+.targetSelect {
+  flex: 1;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btnGhost {
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 16px;
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-ash-700);
+  border: 1px solid var(--entgra-ash-200);
+}
+
+.btnPrimary {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 18px;
+  border-radius: var(--entgra-radius);
+  background: var(--entgra-accent);
+  color: #fff;
+}
+
+.btnPrimary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btnFull {
+  width: 100%;
+  margin-top: 18px;
+  padding: 10px;
+}
+
+/* --- export: format radios --- */
+.formats {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formatOption {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 14px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  cursor: pointer;
+  background: #fff;
+}
+
+.formatOptionActive {
+  border-color: var(--entgra-accent);
+  background: var(--entgra-accent-soft);
+}
+
+.radioDot {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  border: 2px solid var(--entgra-ash-300);
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radioDotActive {
+  border-color: var(--entgra-accent);
+}
+
+.radioDotFill {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--entgra-accent);
+}
+
+.formatLabel {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--entgra-ash-900);
+}
+
+.formatDescription {
+  font-size: 11.5px;
+  color: var(--entgra-ash-400);
+}

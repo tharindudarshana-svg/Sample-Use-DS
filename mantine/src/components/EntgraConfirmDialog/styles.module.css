@@ -1,0 +1,56 @@
+.overlay {
+  background: rgba(16, 24, 40, 0.42);
+}
+
+.content {
+  border-radius: calc(var(--entgra-radius) + 6px) !important;
+  box-shadow: var(--entgra-shadow-4);
+}
+
+.body {
+  padding: 30px 28px 24px !important;
+  text-align: center;
+}
+
+.iconBadge {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+.icon_info {
+  background: var(--entgra-info-soft);
+  color: var(--entgra-info);
+}
+.icon_warning {
+  background: var(--entgra-warning-soft);
+  color: var(--entgra-warning);
+}
+.icon_danger {
+  background: var(--entgra-danger-soft);
+  color: var(--entgra-danger);
+}
+
+.title {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  margin-bottom: 6px;
+}
+
+.description {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--entgra-ash-500);
+  margin: 0 0 22px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}

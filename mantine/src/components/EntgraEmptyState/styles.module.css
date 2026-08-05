@@ -1,0 +1,70 @@
+.root {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 18px;
+  box-shadow: var(--entgra-shadow-1);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.sm {
+  padding: 28px 20px;
+}
+.md {
+  padding: 44px 24px;
+}
+.lg {
+  padding: 60px 32px;
+}
+
+.tile {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+.tileNeutral {
+  background: var(--entgra-ash-50);
+  color: var(--entgra-ash-300);
+}
+.tileDanger {
+  background: var(--entgra-danger-soft);
+  color: var(--entgra-danger);
+}
+.tileInfo {
+  background: var(--entgra-info-soft);
+  color: var(--entgra-info);
+}
+
+.illustration {
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+  margin-bottom: 5px;
+}
+
+.description {
+  font-size: 13.5px;
+  color: var(--entgra-ash-400);
+  line-height: 1.55;
+  max-width: 280px;
+  margin: 0 auto 18px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,134 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: calc(var(--entgra-radius) + 6px);
+  box-shadow: var(--entgra-shadow-1);
+  overflow: hidden;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.headRow {
+  background: var(--entgra-ash-50);
+}
+
+.th {
+  font-family: var(--entgra-font-base);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-500);
+  padding: 12px 18px;
+}
+
+.row {
+  border-top: 1px solid var(--entgra-ash-100);
+}
+
+.td {
+  padding: 9px 18px;
+  font-size: 13.5px;
+}
+
+.cellInput {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--entgra-ash-900);
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+.cellInput:focus {
+  border-color: var(--entgra-accent);
+  background: #fff;
+}
+
+.numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.computedValue {
+  display: inline-block;
+  width: 100%;
+  padding: 8px 10px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.removeCell {
+  text-align: center;
+}
+
+.removeBtn {
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  color: var(--entgra-ash-300);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 6px;
+}
+.removeBtn:hover {
+  color: var(--entgra-danger);
+  background: var(--entgra-danger-soft);
+}
+
+.addRow {
+  border-top: 1px solid var(--entgra-ash-100);
+}
+.addCell {
+  padding: 10px 18px;
+}
+
+.addLineBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--entgra-accent);
+  border: 1px dashed var(--entgra-accent-300);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.addLineBtn:hover {
+  background: var(--entgra-accent-soft);
+}
+
+.totalRow {
+  border-top: 1px solid var(--entgra-ash-100);
+  background: var(--entgra-ash-25);
+}
+.totalLabel {
+  padding: 14px 18px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--entgra-ash-500);
+}
+.totalValue {
+  padding: 14px 18px;
+  text-align: right;
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}

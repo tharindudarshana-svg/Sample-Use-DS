@@ -1,0 +1,112 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bar {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 4px);
+  box-shadow: var(--entgra-shadow-1);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  row-gap: 12px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+}
+
+.viewPill {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--entgra-ash-200);
+  background: #fff;
+  color: var(--entgra-ash-600);
+}
+.viewPillActive {
+  font-weight: 600;
+  border: 0;
+  background: var(--entgra-accent);
+  color: #fff;
+}
+
+.savePill {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px dashed var(--entgra-ash-200);
+  background: #fff;
+  color: var(--entgra-accent);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.label {
+  font-size: 12.5px;
+  color: var(--entgra-ash-500);
+  white-space: nowrap;
+}
+.selectWrap {
+  position: relative;
+}
+.select {
+  font-family: var(--entgra-font-base);
+  font-size: 12.5px;
+  padding: 7px 28px 7px 11px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  appearance: none;
+  background: #fff;
+  color: var(--entgra-ash-900);
+  cursor: pointer;
+}
+.chevron {
+  position: absolute;
+  right: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--entgra-ash-400);
+}
+.dirBtn {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  padding: 7px 9px;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: var(--entgra-radius);
+  background: #fff;
+  color: var(--entgra-ash-600);
+  display: inline-flex;
+  align-items: center;
+}
+.dirFlipped {
+  transform: scaleY(-1);
+}
+.divider {
+  width: 1px;
+  height: 22px;
+  background: var(--entgra-ash-100);
+  flex: none;
+}

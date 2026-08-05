@@ -1,0 +1,42 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 22px;
+  background: var(--entgra-ash-25);
+  border-top: 1px solid var(--entgra-ash-100);
+}
+
+.sticky {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--entgra-font-base);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--entgra-warning);
+}
+.statusHidden {
+  visibility: hidden;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--entgra-warning);
+  flex: none;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex: none;
+}

@@ -1,0 +1,54 @@
+.overlay {
+  background: rgba(16, 24, 40, 0.42);
+}
+
+.content {
+  box-shadow: var(--entgra-shadow-4);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+  flex: none;
+}
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+.close {
+  color: var(--entgra-ash-400);
+  border-radius: var(--entgra-radius);
+}
+.close:hover {
+  background: var(--entgra-ash-50);
+  color: var(--entgra-ash-700);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0 !important;
+}
+
+.scrollArea {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.footer {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 24px;
+  background: var(--entgra-ash-25);
+  border-top: 1px solid var(--entgra-ash-50);
+}

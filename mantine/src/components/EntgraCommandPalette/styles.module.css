@@ -1,0 +1,131 @@
+.trigger {
+  cursor: pointer;
+  font-family: var(--entgra-font-base);
+  font-size: 13.5px;
+  padding: 11px 16px;
+  border-radius: var(--entgra-radius);
+  background: var(--entgra-ash-50);
+  border: 1px solid var(--entgra-ash-100);
+  color: var(--entgra-ash-500);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 320px;
+  justify-content: space-between;
+}
+.trigger:hover {
+  background: var(--entgra-ash-100);
+}
+.triggerLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.triggerIcon {
+  color: var(--entgra-ash-400);
+  flex: none;
+}
+.kbd {
+  font-family: var(--entgra-font-mono);
+  font-size: 11px;
+  background: #fff;
+  border: 1px solid var(--entgra-ash-200);
+  border-radius: 5px;
+  padding: 2px 6px;
+  color: var(--entgra-ash-400);
+}
+
+.modalContent {
+  border-radius: 20px;
+  box-shadow: var(--entgra-shadow-4);
+  overflow: hidden;
+}
+.modalBody {
+  padding: 0;
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--entgra-ash-50);
+}
+.searchIcon {
+  color: var(--entgra-ash-400);
+  flex: none;
+}
+.searchInput {
+  flex: 1;
+  border: 0;
+  outline: none;
+  font-family: var(--entgra-font-base);
+  font-size: 15px;
+  color: var(--entgra-ash-900);
+  background: transparent;
+}
+.searchInput::placeholder {
+  color: var(--entgra-ash-400);
+}
+.kbdEsc {
+  font-family: var(--entgra-font-mono);
+  font-size: 11px;
+  background: var(--entgra-ash-50);
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: 5px;
+  padding: 2px 6px;
+  color: var(--entgra-ash-400);
+  flex: none;
+}
+
+.results {
+  max-height: 380px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.empty {
+  padding: 32px 12px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--entgra-ash-400);
+}
+
+.group {
+  margin-bottom: 6px;
+}
+.groupLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--entgra-ash-400);
+  padding: 8px 10px 6px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: var(--entgra-ash-700);
+  cursor: pointer;
+}
+.itemLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.itemActive {
+  background: var(--entgra-accent-soft);
+  color: var(--entgra-accent-700);
+}
+
+.shortcut {
+  font-family: var(--entgra-font-mono);
+  font-size: 11px;
+  color: var(--entgra-ash-300);
+}

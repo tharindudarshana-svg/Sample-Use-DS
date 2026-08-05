@@ -1,0 +1,185 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+}
+.gridColumn {
+  grid-template-columns: 1fr;
+}
+.gridStretch .tile {
+  height: 100%;
+}
+
+.tile {
+  background: #fff;
+  border: 1px solid var(--entgra-ash-100);
+  border-radius: calc(var(--entgra-radius) + 2px);
+  padding: 20px;
+  box-shadow: var(--entgra-shadow-1);
+  animation: entgra-fade-in 0.32s ease both;
+  font-family: var(--entgra-font-base);
+}
+.tile:focus-visible {
+  outline: none;
+  box-shadow: var(--entgra-shadow-1), 0 0 0 3px var(--entgra-accent-soft);
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 34px;
+}
+
+.iconSq {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* `blue` (the default) is the Ash-neutral treatment — ash-gray fill, thin border. */
+.accent-blue {
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+  border: 1px solid var(--entgra-ash-200);
+}
+.accent-green {
+  background: var(--entgra-success-soft);
+  color: var(--entgra-success);
+}
+.accent-amber {
+  background: var(--entgra-warning-soft);
+  color: var(--entgra-warning);
+}
+.accent-red {
+  background: var(--entgra-danger-soft);
+  color: var(--entgra-danger);
+}
+/* Not covered by a semantic token — local, component-scoped hues per CONVENTIONS.md. */
+.accent-cyan {
+  background: #e3f6f8;
+  color: #0e7490;
+}
+.accent-purple {
+  background: #f1eafc;
+  color: #7c3aed;
+}
+.accent-orange {
+  background: #fdece0;
+  color: #c2410c;
+}
+
+/* trend pill */
+.trendPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.tone-positive {
+  background: var(--entgra-success-soft);
+  color: var(--entgra-success);
+}
+.tone-negative {
+  background: var(--entgra-danger-soft);
+  color: var(--entgra-danger);
+}
+.tone-neutral {
+  background: var(--entgra-ash-100);
+  color: var(--entgra-ash-600);
+}
+
+/* ratio */
+.ratio {
+  text-align: right;
+}
+.ratioLabel {
+  font-size: 11px;
+  color: var(--entgra-ash-400);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.ratioTrack {
+  width: 64px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--entgra-ash-100);
+  margin-top: 6px;
+  margin-left: auto;
+  overflow: hidden;
+}
+.ratioFill {
+  height: 100%;
+  transition: width 0.2s ease;
+}
+
+.plainPercent {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--entgra-ash-900);
+}
+
+.dateRange {
+  text-align: right;
+  font-size: 11px;
+  color: var(--entgra-ash-400);
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.valueRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+.value {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--entgra-ash-900);
+  font-variant-numeric: tabular-nums;
+}
+.unit {
+  font-size: 14px;
+  color: var(--entgra-ash-400);
+  font-weight: 500;
+  margin-left: 4px;
+}
+.sparkline {
+  flex: none;
+  margin-bottom: 4px;
+}
+
+.caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+}
+.label {
+  font-size: 13px;
+  color: var(--entgra-ash-400);
+  font-weight: 500;
+}
+.viewLink {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--entgra-accent);
+  white-space: nowrap;
+  text-decoration: none;
+}
+.viewLink:hover {
+  opacity: 0.8;
+}
